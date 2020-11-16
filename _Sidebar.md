@@ -4,7 +4,7 @@
 ## [Ingest and Extract](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/5.1-ingest-and-extract-v01.pdf)
 ## [Data Rescue](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/5.2-climate-data-rescue-v01.pdf)
 ## [Quality](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/5.3-observations-quality-control-v01.pdf)
-## [Analyse Genarate Data](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/6.1-analyse-and-generate-climate-data-generic-v01.pdf)
+## [Analyse & Generate Data](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/6.1-analyse-and-generate-climate-data-generic-v01.pdf)
 ## [Derived Data](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/6.1.2-derived-observations-statistical-data-v02.pdf)
 ## [Climate Monitoring](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/6.1.2-generate-climate-monitoring-grids-v02.pdf)
 ## [Standard WMO Products](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/6.1.2-generate-standard-wmo-data-products-v01.pdf)
