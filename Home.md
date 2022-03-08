@@ -1,6 +1,11 @@
-Welcome to the WMO-No.1131 wiki!
-
-
+# Welcome to Climate Data Management System Specifications!
 
 
 ![WMO-No 1131](https://user-images.githubusercontent.com/74200529/98822316-fad18f80-2430-11eb-8030-2275257bfb3f.png)
+
+## References
+
+* **WMO-No     1131**, 2014, [Climate Data Management System Specifications](https://library.wmo.int/index.php?lvl=notice_display&id=16300#.U8Yw9vmSxDA)
+* **WMO-No     1238**, 2019, [Manual on High-Quality Global Data Management Framework for Climate](https://library.wmo.int/?lvl=notice_display&id=21686)
+* **WMO-No     100**, 2022 (draft), [Guidelines on Climatological Practices: CHAPTER 2. OBSERVATIONAL CLIMATE DATA AND MANAGEMENT]
+* **WMO/TD-No. 1186**, 2020,	Guidelines on Climate Metadata and Homogenization
