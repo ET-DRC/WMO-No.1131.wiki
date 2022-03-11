@@ -4,7 +4,7 @@
 ![WMO-No 1131](https://user-images.githubusercontent.com/74200529/98822316-fad18f80-2430-11eb-8030-2275257bfb3f.png)
 
 ## References
-
+* **ET-DRC**, 2020, [Draft : Climate Data Model](https://github.com/ET-DRC/WMO-No.1131/blob/main/References/Climate%20Data%20Model_Draft.pdf)
 * **WMO-No     1192**, 2019, [Wigos Metadata Standard](https://library.wmo.int/?lvl=notice_display&id=19925#.YisjvHrMJaQ)
 * **WMO-No     1131**, 2014, [Climate Data Management System Specifications](https://library.wmo.int/index.php?lvl=notice_display&id=16300#.U8Yw9vmSxDA)
 * **WMO-No     1238**, 2019, [Manual on High-Quality Global Data Management Framework for Climate](https://library.wmo.int/?lvl=notice_display&id=21686)
