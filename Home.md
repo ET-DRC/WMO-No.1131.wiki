@@ -7,5 +7,5 @@
 
 * **WMO-No     1131**, 2014, [Climate Data Management System Specifications](https://library.wmo.int/index.php?lvl=notice_display&id=16300#.U8Yw9vmSxDA)
 * **WMO-No     1238**, 2019, [Manual on High-Quality Global Data Management Framework for Climate](https://library.wmo.int/?lvl=notice_display&id=21686)
-* **WMO-No     100**, 2022 (draft), [Guidelines on Climatological Practices: CHAPTER 2. OBSERVATIONAL CLIMATE DATA AND MANAGEMENT](https://github.com/ET-DRC/WMO-No.1131/blob/main/user_story/References/Draft_CHAPTER 2_ng.pdf)
+* **WMO-No     100**, 2022 (draft),[Guidelines on Climatological Practices:CHAPTER 2. OBSERVATIONAL CLIMATE DATA AND MANAGEMENT](https://github.com/ET-DRC/WMO-No.1131/blob/main/References/Draft_CHAPTER 2_ng.pdf)
 * **WMO/TD-No. 1186**, 2020,	Guidelines on Climate Metadata and Homogenization
