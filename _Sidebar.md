@@ -23,3 +23,6 @@
 ## [Quality](https://github.com/ET-DRC/WMO-No.1131/blob/main/conceptual_diagram/CDMS-conceptual-architecture-qa-qc-v0-2.png)
 
 # Call for Tender
+## [Singapore](https://github.com/ET-DRC/WMO-No.1131/blob/main/Call_For_Tender/Singapour_CDMS_Requirement_Specifications.pdf)
+## [Data Services](https://github.com/ET-DRC/WMO-No.1131/blob/main/Call_For_Tender/Bangladesh Climate change and sustainable development.pdf)
+
