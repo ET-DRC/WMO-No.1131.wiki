@@ -26,3 +26,7 @@
 ## [Singapore](https://github.com/ET-DRC/WMO-No.1131/blob/main/Call_For_Tender/Singapour_CDMS_Requirement_Specifications.pdf)
 ## [Bangladesh](https://github.com/ET-DRC/WMO-No.1131/blob/main/Call_For_Tender/Bangladesh_Climate_change_and_sustainable_development.pdf)
 
+# TT-CDM
+## [Data Model Specifications](https://github.com/ET-DRC/WMO-No.1131/blob/main/ppt/20220316_TT-CDM_ET-DRC_Spec_sent_small.pdf)
+## [CDMSs and NMHSs](https://github.com/ET-DRC/WMO-No.1131/blob/main/ppt/20220316_TT-CDM_ET-DRC_NMHSs_sent_small.pdf)
+
