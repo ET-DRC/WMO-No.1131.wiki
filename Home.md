@@ -3,6 +3,9 @@
 
 ![WMO-No 1131](https://user-images.githubusercontent.com/74200529/98822316-fad18f80-2430-11eb-8030-2275257bfb3f.png)
 
+## Meeting for the WMO-No.1131 upgrade
+* **10 June 2022** [Report summary](https://github.com/ET-DRC/WMO-No.1131/blob/main/References/Climate%20Data%20Model_Draft.pdf)
+
 ## References
 * **ET-DRC**, 2020, [Draft : Climate Data Model](https://github.com/ET-DRC/WMO-No.1131/blob/main/References/Climate%20Data%20Model_Draft.pdf)
 * **WMO-No     1192**, 2019, [Wigos Metadata Standard](https://library.wmo.int/?lvl=notice_display&id=19925#.YisjvHrMJaQ)
