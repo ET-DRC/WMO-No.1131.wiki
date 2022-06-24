@@ -3,7 +3,7 @@
 
 ![WMO-No 1131](https://user-images.githubusercontent.com/74200529/98822316-fad18f80-2430-11eb-8030-2275257bfb3f.png)
 
-## Access to the [Issue Tracker](https://wmoomm.sharepoint.com/:f:/s/Services/Ermb6qEKLyBPlS0pFGMSNmYBSU_52e32-6NfN7Myymekyw)
+## Access to the [Issue Tracker](https://wmoomm.sharepoint.com/:f:/s/Services/ElA0hSMFKg9JkHLapo4mW8YBCP7G5VVW7dy_W1nVgddgBw)
 
 ## Meeting for the WMO-No.1131 upgrade
 * **10 June 2022** [Report summary](https://github.com/ET-DRC/WMO-No.1131/blob/main/Meeting/20220610_Meeting_Update_WMO-No%201131.pdf)
