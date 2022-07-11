@@ -6,6 +6,7 @@
 ## Access to the [Issue Tracker](https://wmoomm.sharepoint.com/:f:/s/Services/ElA0hSMFKg9JkHLapo4mW8YBCP7G5VVW7dy_W1nVgddgBw)
 
 ## Meetings for the WMO-No.1131 upgrade
+* **7 July  2022** [Report summary](https://github.com/ET-DRC/WMO-No.1131/blob/main/Meeting/20220707_Meeting_WMO-No1131_v3.pdf)
 * **24 June 2022** [Report summary](https://github.com/ET-DRC/WMO-No.1131/blob/main/Meeting/20220624_Meeting_Update_WMO-No%201131.pdf)
 * **10 June 2022** [Report summary](https://github.com/ET-DRC/WMO-No.1131/blob/main/Meeting/20220610_Meeting_Update_WMO-No%201131.pdf)
 
